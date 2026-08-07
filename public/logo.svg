@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="adipose.ai logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="20%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#EF8354"/>
+      <stop offset="100%" stop-color="#D64F31"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="248" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.14" fill="none" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M200 120 l52 -30 52 30 0 60 -52 30 -52 -30 z"/>
+    <path d="M262 240 l52 -30 52 30 0 60 -52 30 -52 -30 z"/>
+    <path d="M170 300 l52 -30 52 30 0 60 -52 30 -52 -30 z"/>
+    <g stroke-width="10">
+      <path d="M96 180 l50 28"/>
+      <circle cx="88" cy="174" r="14" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+      <circle cx="152" cy="212" r="10" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+      <path d="M368 140 l44 -26 M368 140 l6 50"/>
+      <circle cx="366" cy="138" r="14" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+      <circle cx="418" cy="112" r="10" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+      <circle cx="376" cy="194" r="10" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+      <path d="M128 388 l48 22"/>
+      <circle cx="120" cy="384" r="12" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+      <circle cx="182" cy="414" r="9" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+      <path d="M382 356 l40 30"/>
+      <circle cx="378" cy="352" r="12" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+      <circle cx="428" cy="390" r="9" fill="#ffffff" fill-opacity="0.14" stroke="none"/>
+    </g>
+  </g>
+  <text x="256" y="284" text-anchor="middle" fill="#ffffff"
+        font-family="'Poppins','Segoe UI',system-ui,sans-serif" font-weight="500" font-size="92"
+        letter-spacing="1">adipose.ai</text>
+</svg>
